@@ -570,6 +570,7 @@ export default function TabulatorSpreadsheetExample() {
                 <Label htmlFor="status-intern" className="text-sm">연차중</Label>
               </div>
             </div>
+
           </div>
           <div className="flex items-center gap-2">
             <label className="w-20 font-medium text-sm text-gray-700">고용 형태</label>
